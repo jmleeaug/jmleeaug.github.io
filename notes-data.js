@@ -5,7 +5,7 @@ window.NOTES_DATA = {
       "id": "p-mxwxeelr-4c1d02e5",
       "title": "죄수의 안락함과 자유인의 공포",
       "date": "2026-12-21",
-      "body": "평화로운 일상을 살다가 무대라는 시험장으로 올라간다고 생각하는지. 그러나 일상이 속박이고 느린 죽음이라면, 응당 내가 가져야 할 자유와 삶을 위해 나아가 표현하지 않을 수 없다. 소녀 피타는 보디가드 크리시와 함께 수영 시합을 위한 연습을 하고 있다. 시끄럽고 무서운 총성이 울리자마자 출발해야 한다. 크리시는 \"이 소리가 널 자유롭게 해 줄 때까지 너는 죄수인 거야\"라고 한다. 영화 <맨 온 파이어>에서. \n\nCreasy: The gunshot holds no fear. Say it.\nPita: The gunshot holds no fear.\nCreasy: You welcome the sound. In fact it's the sound that sets you free. You are a prisoner on this block until that sound sets you free.",
+      "body": "평화로운 일상을 살다가 무대라는 시험장으로 올라간다고 생각하는지. 그러나 일상이 속박이고 느린 죽음이라면, 응당 내가 가져야 할 자유와 삶을 위해 나아가 표현하지 않을 수 없다. 소녀 피타는 보디가드 크리시와 함께 수영 시합을 위한 연습을 하고 있다. 시합은 두렵고, 시끄러운 총성이 울리자마자 물로 뛰어들어야 한다. 크리시는 \"이 소리가 널 자유롭게 해 줄 때까지 너는 죄수인 거야\"라고 한다. 영화 <맨 온 파이어>에서. \n\nCreasy: The gunshot holds no fear. Say it.\nPita: The gunshot holds no fear.\nCreasy: You welcome the sound. In fact it's the sound that sets you free. You are a prisoner on this block until that sound sets you free.",
       "createdAt": "2026-12-21T07:00:44.271Z",
       "publishedAt": "2026-12-21T07:11:56.540Z"
     },
